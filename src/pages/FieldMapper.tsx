@@ -1,5 +1,5 @@
 import { ChevronDown, ChevronRight, KeyRound, RefreshCw, Save, Wrench } from 'lucide-react';
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import type { PageProps } from '@/App';
 import { Badge, Button, Card, Empty, ErrorBox, Spinner, Stat } from '@/components/ui';
 import { api, ApiError, type ExtractionObject, type MappedField, type SchemaStatus } from '@/lib/api';
@@ -22,6 +22,100 @@ function DomainValues({ domain }: { domain: string }) {
         </div>
       ))}
     </div>
+  );
+}
+
+// ---------------------------------------------------------------- column sizing for the fields table
+// Columns size to their longest value (measured with the cell's font, capped so one long name cannot crowd out the
+// rest); a drag handle on each header resizes it by hand and the width is remembered. Double-click resets to auto.
+const MONO = 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace';
+const SANS = 'Inter, ui-sans-serif, system-ui, sans-serif';
+type ColId = 'pick' | 'key' | 'field' | 'desc' | 'ddic' | 'sf' | 'business' | 'width' | 'fixed';
+/** pct: the share of values the auto width fits in full (1 = the longest); the rest truncate with a hover title. */
+interface ColSpec { id: ColId; label: string; font: string; min: number; max: number; fixed?: boolean; pct?: number; text?: (f: MappedField) => string }
+const PAD = 18; // horizontal cell padding (px-2 each side) plus a little air
+const COLS: ColSpec[] = [
+  { id: 'pick', label: '', font: '', min: 32, max: 32, fixed: true },
+  { id: 'key', label: 'Key', font: '', min: 44, max: 44, fixed: true },
+  { id: 'field', label: 'SAP field', font: `600 14px ${MONO}`, min: 90, max: 280, pct: 1, text: (f) => f.FIELDNAME },
+  { id: 'desc', label: 'Description', font: `14px ${SANS}`, min: 240, max: 560 },
+  { id: 'ddic', label: 'DDIC type', font: `12px ${MONO}`, min: 84, max: 160,
+    text: (f) => `${f.DATATYPE}(${Number(f.LENG)}${Number(f.DECIMALS) ? `,${Number(f.DECIMALS)}` : ''})` },
+  { id: 'sf', label: 'Snowflake', font: `12px ${MONO}`, min: 96, max: 200, text: (f) => (f.readable ? String(f.sfType ?? '') : 'not readable') },
+  { id: 'business', label: 'Business name', font: `12px ${MONO}`, min: 120, max: 360, text: (f) => String(f.businessName ?? '') },
+  { id: 'width', label: 'Width', font: `12px ${SANS}`, min: 56, max: 90, text: (f) => String(f.width ?? '') },
+  { id: 'fixed', label: 'Fixed values', font: `12px ${SANS}`, min: 96, max: 220, text: (f) => (f.decodable ? `▸ ${f.DOMNAME}` : '') },
+];
+const HEADER_FONT = `600 12px ${SANS}`;
+const STORE = 'jco.fieldMapper.columnWidths';
+
+let canvas: HTMLCanvasElement | null = null;
+function measure(text: string, font: string): number {
+  canvas ??= document.createElement('canvas');
+  const ctx = canvas.getContext('2d')!;
+  ctx.font = font;
+  return ctx.measureText(text).width;
+}
+
+function useColumnWidths(rows: MappedField[]) {
+  const [manual, setManual] = useState<Partial<Record<ColId, number>>>(() => {
+    try { return JSON.parse(localStorage.getItem(STORE) || '{}'); } catch { return {}; }
+  });
+  useEffect(() => { localStorage.setItem(STORE, JSON.stringify(manual)); }, [manual]);
+  const auto = useMemo(() => {
+    const out = {} as Record<ColId, number>;
+    for (const c of COLS) {
+      if (c.fixed) { out[c.id] = c.min; continue; }
+      // Header labels render upper case with letter spacing. Values size to the 95th percentile by default so a handful of
+      // very long names (truncated, full text on hover) do not widen the column for everyone; SAP field fits them all.
+      let w = measure(c.label.toUpperCase(), HEADER_FONT) + c.label.length * 0.6;
+      if (c.text && rows.length) {
+        const lens = rows.map((r) => measure(c.text!(r), c.font)).sort((a, b) => a - b);
+        w = Math.max(w, lens[Math.min(lens.length - 1, Math.floor(lens.length * (c.pct ?? 0.95)))]);
+      }
+      out[c.id] = Math.round(Math.min(c.max, Math.max(c.min, w + PAD)));
+    }
+    return out;
+  }, [rows]);
+  const width = (id: ColId) => manual[id] ?? auto[id];
+  const drag = useRef<{ id: ColId; x: number; w: number } | null>(null);
+  const onMove = useCallback((e: PointerEvent) => {
+    const d = drag.current;
+    if (!d) return;
+    const c = COLS.find((x) => x.id === d.id)!;
+    setManual((m) => ({ ...m, [d.id]: Math.round(Math.max(Math.min(c.min, 60), d.w + e.clientX - d.x)) }));
+  }, []);
+  const onUp = useCallback(() => {
+    drag.current = null;
+    document.body.style.cursor = '';
+    document.body.style.userSelect = '';
+    window.removeEventListener('pointermove', onMove);
+    window.removeEventListener('pointerup', onUp);
+  }, [onMove]);
+  const startResize = (id: ColId, e: ReactPointerEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    const th = (e.currentTarget as HTMLElement).parentElement!;
+    drag.current = { id, x: e.clientX, w: th.getBoundingClientRect().width };
+    document.body.style.cursor = 'col-resize';
+    document.body.style.userSelect = 'none';
+    window.addEventListener('pointermove', onMove);
+    window.addEventListener('pointerup', onUp);
+  };
+  const reset = (id?: ColId) => setManual((m) => { if (!id) return {}; const n = { ...m }; delete n[id]; return n; });
+  // Description takes the remaining space unless it was resized by hand; the table never gets narrower than its columns.
+  const descFlexible = manual.desc == null;
+  const minWidth = COLS.reduce((n, c) => n + (c.id === 'desc' && descFlexible ? c.min : width(c.id)), 0);
+  return { width, startResize, reset, descFlexible, minWidth, resized: Object.keys(manual).length > 0 };
+}
+
+function ResizeHandle({ onPointerDown, onReset }: { onPointerDown: (e: ReactPointerEvent) => void; onReset: () => void }) {
+  return (
+    <span role="separator" aria-orientation="vertical" title="Drag to resize · double-click to fit"
+      onPointerDown={onPointerDown} onDoubleClick={onReset} onClick={(e) => e.stopPropagation()}
+      className="group absolute right-0 top-0 z-20 flex h-full w-2.5 cursor-col-resize select-none justify-center">
+      <span className="my-1.5 w-px bg-gray-200 group-hover:w-0.5 group-hover:bg-sky-500" />
+    </span>
   );
 }
 
@@ -66,6 +160,7 @@ export default function FieldMapper({ selected, navigate }: PageProps) {
   const all = fields.data ?? [];
   const byName = useMemo(() => new Map(all.map((f) => [f.FIELDNAME, f])), [all]);
   const effective = useMemo(() => new Set([...chosen, ...keys, ...(inc ? [inc] : [])]), [chosen, keys, inc]);
+  const cols = useColumnWidths(all);
   const width = [...effective].reduce((n, f) => n + (byName.get(f)?.width ?? 0), 0);
   const rowMax = readFunction === 'RFC_READ_TABLE' ? 512 : 30000;
   const keyWidth = [...keys].reduce((n, f) => n + (byName.get(f)?.width ?? 0), 0);
@@ -212,17 +307,22 @@ export default function FieldMapper({ selected, navigate }: PageProps) {
         <label className="flex items-center gap-1 text-xs text-gray-600">
           <input type="checkbox" checked={onlyChosen} onChange={(e) => setOnlyChosen(e.target.checked)} />selected only
         </label>
+        {cols.resized && <button onClick={() => cols.reset()} className="text-xs text-sf-dark hover:underline" title="Fit every column to its content again">Reset columns</button>}
       </>}>
-        <div className="max-h-[560px] overflow-y-auto">
-          {/* Fixed layout: an expanded fixed-value list must wrap, not widen the table. */}
-          <table className="w-full table-fixed text-sm">
+        <div className="max-h-[560px] overflow-auto">
+          {/* Fixed layout with measured widths: an expanded fixed-value list wraps instead of widening the table. */}
+          <table className="w-full table-fixed text-sm [&_td]:px-2 [&_th]:px-2" style={{ minWidth: cols.minWidth }}>
             <colgroup>
-              <col className="w-8" /><col className="w-10" /><col className="w-28" /><col />
-              <col className="w-24" /><col className="w-32" /><col className="w-60" /><col className="w-14" /><col className="w-36" />
+              {COLS.map((c) => <col key={c.id} style={c.id === 'desc' && cols.descFlexible ? undefined : { width: cols.width(c.id) }} />)}
             </colgroup>
             <thead className="sticky top-0 z-10 bg-white"><tr className="border-b text-left text-xs uppercase text-gray-500">
-              <th className="py-2" /><th title="Key">Key</th><th>SAP field</th><th>Description</th>
-              <th>DDIC type</th><th>Snowflake</th><th>Business name</th><th className="text-right">Width</th><th className="text-right">Fixed values</th>
+              {COLS.map((c) => (
+                <th key={c.id} title={c.id === 'key' ? 'Key' : undefined}
+                  className={cn('relative whitespace-nowrap py-2', (c.id === 'width' || c.id === 'fixed') && 'text-right')}>
+                  <span className="block truncate">{c.label}</span>
+                  {!c.fixed && <ResizeHandle onPointerDown={(e) => cols.startResize(c.id, e)} onReset={() => cols.reset(c.id)} />}
+                </th>
+              ))}
             </tr></thead>
             <tbody>
               {visible.map((f) => {
@@ -240,11 +340,11 @@ export default function FieldMapper({ selected, navigate }: PageProps) {
                         <KeyRound className="h-3.5 w-3.5" />
                       </button>
                     </td>
-                    <td className="font-mono font-semibold text-sf-deeper">{f.FIELDNAME}</td>
-                    <td className="text-gray-700">{f.FIELDTEXT || f.SCRTEXT_L}
+                    <td className="truncate font-mono font-semibold text-sf-deeper" title={f.FIELDNAME}>{f.FIELDNAME}</td>
+                    <td className="break-words text-gray-700">{f.FIELDTEXT || f.SCRTEXT_L}
                       {f.REFFIELD && <span className="ml-1 text-xs text-gray-400">({f.REFTABLE}.{f.REFFIELD})</span>}</td>
-                    <td className="font-mono text-xs">{f.DATATYPE}({Number(f.LENG)}{Number(f.DECIMALS) ? `,${Number(f.DECIMALS)}` : ''})</td>
-                    <td className="font-mono text-xs text-gray-600">{f.readable ? f.sfType : <Badge tone="red">not readable</Badge>}</td>
+                    <td className="truncate font-mono text-xs">{f.DATATYPE}({Number(f.LENG)}{Number(f.DECIMALS) ? `,${Number(f.DECIMALS)}` : ''})</td>
+                    <td className="truncate font-mono text-xs text-gray-600">{f.readable ? f.sfType : <Badge tone="red">not readable</Badge>}</td>
                     <td className="truncate font-mono text-xs" title={f.businessName}>{f.businessName}</td>
                     <td className="text-right text-xs">{f.width}</td>
                     <td className="text-right">
