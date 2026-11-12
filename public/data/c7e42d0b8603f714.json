@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BUSVOLSELECTIONCRITERIA", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BUSVOLSELECTIONCRITERIA"}, {"name": "CNDNCONTRSETTLEMENTCALENDAR", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CNDNCONTRSETTLEMENTCALENDAR"}, {"name": "CONDITIONCONTRACT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONDITIONCONTRACT"}]}

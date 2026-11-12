@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "ACDOCA_CHANGE_LOG", "kind": "TABLE", "rows": 1200, "suggestedSapObject": "ACDOCA_CHANGE_LOG"}, {"name": "DRIP_LOG", "kind": "TABLE", "rows": 251, "suggestedSapObject": "DRIP_LOG"}, {"name": "V_DRIP_RECON", "kind": "VIEW", "rows": 0, "suggestedSapObject": "DRIP_RECON"}]}

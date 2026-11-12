@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "EVENTREASON", "kind": "TABLE", "rows": 10, "suggestedSapObject": "EVENTREASON"}, {"name": "EVENTREASONTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "EVENTREASONTEXT"}, {"name": "EVENTREASONTIMESLICE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "EVENTREASONTIMESLICE"}]}

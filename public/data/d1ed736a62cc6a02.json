@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "PICKLIST", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PICKLIST"}, {"name": "PICKLISTVALUE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PICKLISTVALUE"}, {"name": "PICKLISTVALUETEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PICKLISTVALUETEXT"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "PAYRANGE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PAYRANGE"}, {"name": "PAYRANGETEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PAYRANGETEXT"}, {"name": "PAYRANGETIMESLICE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PAYRANGETIMESLICE"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "JOBRELATIONSHIP", "kind": "TABLE", "rows": 10, "suggestedSapObject": "JOBRELATIONSHIP"}, {"name": "JOBRELATIONSHIPDETAIL", "kind": "TABLE", "rows": 10, "suggestedSapObject": "JOBRELATIONSHIPDETAIL"}, {"name": "JOBRELATIONSHIPDETAILGRID", "kind": "TABLE", "rows": 10, "suggestedSapObject": "JOBRELATIONSHIPDETAILGRID"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "REF_COST_CATEGORY", "kind": "TABLE", "rows": 8, "suggestedSapObject": "REF_COST_CATEGORY"}, {"name": "REF_ORG", "kind": "TABLE", "rows": 2, "suggestedSapObject": "REF_ORG"}, {"name": "REF_VENTURE", "kind": "TABLE", "rows": 9, "suggestedSapObject": "REF_VENTURE"}]}

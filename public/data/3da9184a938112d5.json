@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CLASS", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CLASS"}, {"name": "CLASSINSTRUCTOR", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CLASSINSTRUCTOR"}, {"name": "CLASSTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CLASSTEXT"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "DOCUMENTS", "kind": "TABLE", "rows": 4, "suggestedSapObject": "DOCUMENTS"}, {"name": "DOCUMENT_TEXT", "kind": "TABLE", "rows": 4, "suggestedSapObject": "DOCUMENT_TEXT"}, {"name": "V_DOCUMENTS_FOR_ANALYSIS", "kind": "VIEW", "rows": 0, "suggestedSapObject": "DOCUMENTS_FOR_ANALYSIS"}]}

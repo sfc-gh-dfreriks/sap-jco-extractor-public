@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SERVICEENTRYSHEET", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SERVICEENTRYSHEET"}, {"name": "SERVICEENTRYSHEETITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SERVICEENTRYSHEETITEM"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SCALEVALUE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SCALEVALUE"}, {"name": "SCALEVALUELOCALIZEDTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SCALEVALUELOCALIZEDTEXT"}]}

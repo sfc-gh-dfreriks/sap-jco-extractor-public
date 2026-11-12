@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SAP_S4COM_SUPPLIERINVOICE_V1", "kind": "VIEW", "rows": 0, "suggestedSapObject": "S4COM_SUPPLIERINVOICE_V1"}, {"name": "SUPPLIERINVOICE", "kind": "TABLE", "rows": 500, "suggestedSapObject": "SUPPLIERINVOICE"}, {"name": "SUPPLIERINVOICEITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SUPPLIERINVOICEITEM"}]}

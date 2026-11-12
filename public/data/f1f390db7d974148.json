@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "ESG_RATINGS", "kind": "TABLE", "rows": 320, "suggestedSapObject": "ESG_RATINGS"}, {"name": "RISK_SCORES", "kind": "TABLE", "rows": 320, "suggestedSapObject": "RISK_SCORES"}, {"name": "SANCTIONS_SCREENING", "kind": "TABLE", "rows": 320, "suggestedSapObject": "SANCTIONS_SCREENING"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BILLINGDOCUMENT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BILLINGDOCUMENT"}, {"name": "BILLINGDOCUMENTITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BILLINGDOCUMENTITEM"}, {"name": "SAP_S4COM_BILLINGDOCUMENT_V1", "kind": "VIEW", "rows": 0, "suggestedSapObject": "S4COM_BILLINGDOCUMENT_V1"}]}

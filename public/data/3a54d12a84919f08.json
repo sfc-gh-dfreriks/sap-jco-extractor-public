@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "PAYCOMPONENT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PAYCOMPONENT"}, {"name": "PAYCOMPONENTTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PAYCOMPONENTTEXT"}, {"name": "PAYCOMPONENTTIMESLICE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PAYCOMPONENTTIMESLICE"}]}

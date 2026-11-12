@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BI0_PBPARTNER", "kind": "TABLE", "rows": 8, "suggestedSapObject": "BI0_PBPARTNER"}, {"name": "BIC_AZFIGL_O14", "kind": "TABLE", "rows": 5143, "suggestedSapObject": "BIC_AZFIGL_O14"}, {"name": "BIC_AZLOE_O01", "kind": "TABLE", "rows": 989, "suggestedSapObject": "BIC_AZLOE_O01"}]}

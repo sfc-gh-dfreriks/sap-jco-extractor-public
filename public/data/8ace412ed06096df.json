@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SUPPLIERINVOICE", "kind": "TABLE", "rows": 500, "suggestedSapObject": "SUPPLIERINVOICE"}, {"name": "SUPPLIERINVOICEITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SUPPLIERINVOICEITEM"}]}

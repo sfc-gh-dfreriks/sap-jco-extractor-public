@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "FORMSTATUS", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FORMSTATUS"}, {"name": "FORMSTATUSLOCALIZEDTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FORMSTATUSLOCALIZEDTEXT"}]}

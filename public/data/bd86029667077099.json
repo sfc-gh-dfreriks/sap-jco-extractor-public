@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "MATERIALSUBSTITUTIONREASON", "kind": "TABLE", "rows": 10, "suggestedSapObject": "MATERIALSUBSTITUTIONREASON"}, {"name": "MATERIALSUBSTITUTIONREASONTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "MATERIALSUBSTITUTIONREASONTEXT"}]}

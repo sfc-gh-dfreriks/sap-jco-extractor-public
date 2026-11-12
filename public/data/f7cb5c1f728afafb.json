@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SCF_INVOICES", "kind": "VIEW", "rows": 0, "suggestedSapObject": "SCF_INVOICES"}, {"name": "SCF_PROGRAMS", "kind": "VIEW", "rows": 0, "suggestedSapObject": "SCF_PROGRAMS"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BILLOFMATERIALGROUP", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BILLOFMATERIALGROUP"}, {"name": "BILLOFMATERIALGROUPLINK", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BILLOFMATERIALGROUPLINK"}]}

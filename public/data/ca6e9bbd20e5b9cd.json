@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SALESINQUIRY", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SALESINQUIRY"}, {"name": "SALESINQUIRYITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SALESINQUIRYITEM"}]}

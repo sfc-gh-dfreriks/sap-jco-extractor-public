@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "EXCEPTIONS", "kind": "TABLE", "rows": 5913, "suggestedSapObject": "EXCEPTIONS"}, {"name": "INVOICE_DOCUMENTS", "kind": "TABLE", "rows": 24112, "suggestedSapObject": "INVOICE_DOCUMENTS"}]}

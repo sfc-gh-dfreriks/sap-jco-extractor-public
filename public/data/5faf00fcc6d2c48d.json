@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BUDGETPERIOD", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BUDGETPERIOD"}, {"name": "BUDGETPERIODTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BUDGETPERIODTEXT"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BUSINESSPARTNER", "kind": "TABLE", "rows": 12, "suggestedSapObject": "BUSINESSPARTNER"}, {"name": "ENTERPRISEPROJECTELEMENT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "ENTERPRISEPROJECTELEMENT"}, {"name": "ENTRYVIEWJOURNALENTRY", "kind": "TABLE", "rows": 4398, "suggestedSapObject": "ENTRYVIEWJOURNALENTRY"}]}

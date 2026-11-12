@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "COUPA_INVOICES", "kind": "TABLE", "rows": 3128, "suggestedSapObject": "COUPA_INVOICES"}, {"name": "COUPA_PURCHASE_ORDERS", "kind": "TABLE", "rows": 3200, "suggestedSapObject": "COUPA_PURCHASE_ORDERS"}, {"name": "COUPA_SUPPLIERS", "kind": "TABLE", "rows": 70, "suggestedSapObject": "COUPA_SUPPLIERS"}]}

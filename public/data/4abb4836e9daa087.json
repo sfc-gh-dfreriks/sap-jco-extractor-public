@@ -1,0 +1,1 @@
+{"status": 200, "body": {"status": "match", "missing": [], "extra": [], "layers": {"bronze": "SAP_JCO_TEST.BRONZE.V_LFA1", "silver": "SAP_JCO_TEST.SILVER.DT_LFA1", "gold": "SAP_JCO_TEST.GOLD.DT_LFA1"}}}

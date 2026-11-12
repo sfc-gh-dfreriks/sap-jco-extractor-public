@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BILLINGDOCUMENT", "kind": "TABLE", "rows": 65690, "suggestedSapObject": "BILLINGDOCUMENT"}, {"name": "BUSINESSPARTNER", "kind": "TABLE", "rows": 2750, "suggestedSapObject": "BUSINESSPARTNER"}]}

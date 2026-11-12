@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BIC_AZ_BILLING_O01", "kind": "TABLE", "rows": 420, "suggestedSapObject": "BIC_AZ_BILLING_O01"}, {"name": "BIC_AZ_MATMOV_O01", "kind": "TABLE", "rows": 192, "suggestedSapObject": "BIC_AZ_MATMOV_O01"}]}

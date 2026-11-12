@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "MARKET_CURVE", "kind": "TABLE", "rows": 372, "suggestedSapObject": "MARKET_CURVE"}, {"name": "TRADES", "kind": "TABLE", "rows": 578, "suggestedSapObject": "TRADES"}]}

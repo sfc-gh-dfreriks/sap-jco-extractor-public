@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CEMS_READINGS", "kind": "TABLE", "rows": 10220, "suggestedSapObject": "CEMS_READINGS"}, {"name": "PLUME_DETECTIONS", "kind": "TABLE", "rows": 20, "suggestedSapObject": "PLUME_DETECTIONS"}]}

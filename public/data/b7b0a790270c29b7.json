@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "PROGRAM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PROGRAM"}, {"name": "PROGRAMCAPABILITYRATING", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PROGRAMCAPABILITYRATING"}, {"name": "PROGRAMTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PROGRAMTEXT"}]}

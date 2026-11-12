@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "ITEM", "kind": "TABLE", "rows": 256, "suggestedSapObject": "ITEM"}, {"name": "TRANSACTION", "kind": "TABLE", "rows": 3590, "suggestedSapObject": "TRANSACTION"}, {"name": "TRANSACTIONLINE", "kind": "TABLE", "rows": 6963, "suggestedSapObject": "TRANSACTIONLINE"}, {"name": "VENDOR", "kind": "TABLE", "rows": 81, "suggestedSapObject": "VENDOR"}]}

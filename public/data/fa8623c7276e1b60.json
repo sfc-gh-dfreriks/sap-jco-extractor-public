@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CONTROLLINGOBJECT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONTROLLINGOBJECT"}, {"name": "CONTROLLINGOBJECTCLASS", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONTROLLINGOBJECTCLASS"}, {"name": "CONTROLLINGOBJECTCLASSTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONTROLLINGOBJECTCLASSTEXT"}]}

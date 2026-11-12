@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "COSTORIGINGROUP", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COSTORIGINGROUP"}, {"name": "COSTORIGINGROUPTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COSTORIGINGROUPTEXT"}]}

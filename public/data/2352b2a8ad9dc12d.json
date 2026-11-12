@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SRVCTRANSMASTERAGREEMENT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SRVCTRANSMASTERAGREEMENT"}, {"name": "SRVCTRANSMASTERAGREEMENTITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SRVCTRANSMASTERAGREEMENTITEM"}]}

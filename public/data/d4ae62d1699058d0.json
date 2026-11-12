@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CONTRACCTGDOCBUSPRTNRPTNITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONTRACCTGDOCBUSPRTNRPTNITEM"}, {"name": "CONTRACCTGDOCUMENT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONTRACCTGDOCUMENT"}, {"name": "CONTRACCTGDOCUMENTBUSPARTITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONTRACCTGDOCUMENTBUSPARTITEM"}]}

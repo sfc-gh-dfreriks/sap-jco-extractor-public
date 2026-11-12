@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CURRICULA", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CURRICULA"}, {"name": "CURRICULATEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CURRICULATEXT"}, {"name": "QUALIFICATIONCATEGORIES", "kind": "TABLE", "rows": 10, "suggestedSapObject": "QUALIFICATIONCATEGORIES"}]}

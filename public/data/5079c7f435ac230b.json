@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CONSOLIDATIONVERSION", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONSOLIDATIONVERSION"}, {"name": "CONSOLIDATIONVERSIONRELATION", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONSOLIDATIONVERSIONRELATION"}, {"name": "CONSOLIDATIONVERSIONTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONSOLIDATIONVERSIONTEXT"}]}

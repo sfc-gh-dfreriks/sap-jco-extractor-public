@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "COSTANALYSISRESOURCE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COSTANALYSISRESOURCE"}, {"name": "COSTANALYSISRESOURCETEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COSTANALYSISRESOURCETEXT"}]}

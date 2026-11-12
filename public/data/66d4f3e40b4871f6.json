@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "EQUIPMENT", "kind": "TABLE", "rows": 51, "suggestedSapObject": "EQUIPMENT"}, {"name": "FUNCTIONALLOCATION", "kind": "TABLE", "rows": 16, "suggestedSapObject": "FUNCTIONALLOCATION"}, {"name": "MAINTENANCEORDER", "kind": "TABLE", "rows": 6, "suggestedSapObject": "MAINTENANCEORDER"}]}

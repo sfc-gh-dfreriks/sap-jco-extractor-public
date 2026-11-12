@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "FUND", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FUND"}, {"name": "FUNDTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FUNDTEXT"}, {"name": "FUNDTYPE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FUNDTYPE"}, {"name": "FUNDTYPETEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FUNDTYPETEXT"}]}

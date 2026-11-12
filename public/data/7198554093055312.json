@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "EHSSAMPLINGDEFINITION", "kind": "TABLE", "rows": 10, "suggestedSapObject": "EHSSAMPLINGDEFINITION"}, {"name": "EHSSAMPLINGDEFINITIONHEADER", "kind": "TABLE", "rows": 10, "suggestedSapObject": "EHSSAMPLINGDEFINITIONHEADER"}, {"name": "EHSSMPLGDEFHEADERCLASSIFIER", "kind": "TABLE", "rows": 10, "suggestedSapObject": "EHSSMPLGDEFHEADERCLASSIFIER"}]}

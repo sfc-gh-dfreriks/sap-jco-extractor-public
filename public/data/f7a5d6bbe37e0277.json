@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BANK_ACCOUNTS", "kind": "TABLE", "rows": 4, "suggestedSapObject": "BANK_ACCOUNTS"}, {"name": "STATEMENTS", "kind": "TABLE", "rows": 3099, "suggestedSapObject": "STATEMENTS"}, {"name": "STATEMENT_ENTRIES", "kind": "TABLE", "rows": 30052, "suggestedSapObject": "STATEMENT_ENTRIES"}]}

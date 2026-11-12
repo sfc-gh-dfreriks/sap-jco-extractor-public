@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "ADVANCE_SHIP_NOTICES", "kind": "TABLE", "rows": 19426, "suggestedSapObject": "ADVANCE_SHIP_NOTICES"}, {"name": "ORDER_CONFIRMATIONS", "kind": "TABLE", "rows": 19830, "suggestedSapObject": "ORDER_CONFIRMATIONS"}]}

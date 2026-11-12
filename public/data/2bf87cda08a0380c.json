@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SAP_ORDERS_TO_CASH", "kind": "VIEW", "rows": 0, "suggestedSapObject": "ORDERS_TO_CASH"}, {"name": "V_O2C_ANALYTICS", "kind": "VIEW", "rows": 0, "suggestedSapObject": "O2C_ANALYTICS"}]}

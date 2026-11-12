@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SALESORDERWITHOUTCHARGE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SALESORDERWITHOUTCHARGE"}, {"name": "SALESORDERWITHOUTCHARGEITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SALESORDERWITHOUTCHARGEITEM"}]}

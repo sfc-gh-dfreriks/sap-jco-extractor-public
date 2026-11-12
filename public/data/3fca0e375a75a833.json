@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BRG_CUSTOMER_SALES_AREA", "kind": "TABLE", "rows": 14175, "suggestedSapObject": "BRG_CUSTOMER_SALES_AREA"}, {"name": "DIM_CUSTOMER_360", "kind": "TABLE", "rows": 3450, "suggestedSapObject": "DIM_CUSTOMER_360"}, {"name": "VW_CUSTOMER_RISK", "kind": "VIEW", "rows": 0, "suggestedSapObject": "VW_CUSTOMER_RISK"}]}

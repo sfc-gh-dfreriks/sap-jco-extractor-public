@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "COREWORKFORCE_STANDARDFIELDS", "kind": "TABLE", "rows": 1500, "suggestedSapObject": "COREWORKFORCE_STANDARDFIELDS"}, {"name": "SAP_BDC_SF_ANALYTICS_COREWORKFORCEDATA_V1", "kind": "VIEW", "rows": 0, "suggestedSapObject": "BDC_SF_ANALYTICS_COREWORKFORCEDATA_V1"}]}

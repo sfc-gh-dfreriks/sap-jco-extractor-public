@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "PROMISETOPAY", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PROMISETOPAY"}, {"name": "SAP_S4PCE_PROMISETOPAY_V1", "kind": "VIEW", "rows": 0, "suggestedSapObject": "S4PCE_PROMISETOPAY_V1"}]}

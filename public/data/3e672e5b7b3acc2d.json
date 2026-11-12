@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "COSTCENTER", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COSTCENTER"}, {"name": "COSTCENTERTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COSTCENTERTEXT"}, {"name": "COSTCENTERTIMESLICE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COSTCENTERTIMESLICE"}]}

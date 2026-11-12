@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SUBSCRIPTIONORDER", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SUBSCRIPTIONORDER"}, {"name": "SUBSCRIPTIONORDERITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SUBSCRIPTIONORDERITEM"}]}

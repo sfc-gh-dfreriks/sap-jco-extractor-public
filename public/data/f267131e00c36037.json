@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "TALENTPOOL", "kind": "TABLE", "rows": 10, "suggestedSapObject": "TALENTPOOL"}, {"name": "TALENTPOOLTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "TALENTPOOLTEXT"}, {"name": "TALENTPOOLTIMESLICE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "TALENTPOOLTIMESLICE"}]}

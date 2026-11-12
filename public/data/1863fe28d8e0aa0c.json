@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CHEMICALCOMPLIANCEINFO", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CHEMICALCOMPLIANCEINFO"}, {"name": "CHMLCOMPLIANCEINFOMATERIAL", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CHMLCOMPLIANCEINFOMATERIAL"}]}

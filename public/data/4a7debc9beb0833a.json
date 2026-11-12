@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "PURCHASECONTRACTITEM", "kind": "VIEW", "rows": 0, "suggestedSapObject": "PURCHASECONTRACTITEM"}, {"name": "PURCHASEORDERITEM", "kind": "VIEW", "rows": 0, "suggestedSapObject": "PURCHASEORDERITEM"}, {"name": "SUPPLIER", "kind": "VIEW", "rows": 0, "suggestedSapObject": "SUPPLIER"}]}

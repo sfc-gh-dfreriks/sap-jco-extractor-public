@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "PERFORMANCEDATA", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PERFORMANCEDATA"}, {"name": "SAP_BDC_SF_ANALYTICS_PERFORMANCEDATA_V1", "kind": "VIEW", "rows": 0, "suggestedSapObject": "BDC_SF_ANALYTICS_PERFORMANCEDATA_V1"}]}

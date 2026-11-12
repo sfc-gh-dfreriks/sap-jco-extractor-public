@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "SUBSCRIPTIONCONTRACT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SUBSCRIPTIONCONTRACT"}, {"name": "SUBSCRIPTIONCONTRACTITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "SUBSCRIPTIONCONTRACTITEM"}]}

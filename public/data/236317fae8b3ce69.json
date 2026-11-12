@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "TAXJURISDICTION", "kind": "TABLE", "rows": 10, "suggestedSapObject": "TAXJURISDICTION"}, {"name": "TAXJURISDICTIONTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "TAXJURISDICTIONTEXT"}]}

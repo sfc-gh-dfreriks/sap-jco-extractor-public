@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "OPERATIONALACCTGDOCITEM", "kind": "TABLE", "rows": 10300, "suggestedSapObject": "OPERATIONALACCTGDOCITEM"}, {"name": "OPLACCTGDOCITEMCLEARINGHISTORY", "kind": "TABLE", "rows": 10, "suggestedSapObject": "OPLACCTGDOCITEMCLEARINGHISTORY"}]}

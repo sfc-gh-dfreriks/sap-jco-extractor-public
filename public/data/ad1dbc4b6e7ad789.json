@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CONSOLIDATIONGROUP", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONSOLIDATIONGROUP"}, {"name": "CONSOLIDATIONGROUPTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONSOLIDATIONGROUPTEXT"}]}

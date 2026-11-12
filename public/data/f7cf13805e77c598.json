@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "INVOICELIST", "kind": "TABLE", "rows": 10, "suggestedSapObject": "INVOICELIST"}, {"name": "INVOICELISTITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "INVOICELISTITEM"}]}

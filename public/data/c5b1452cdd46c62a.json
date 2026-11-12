@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BANKACCOUNT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BANKACCOUNT"}, {"name": "BANKACCOUNTTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BANKACCOUNTTEXT"}, {"name": "SAP_S4COM_BANKACCOUNT_V1", "kind": "VIEW", "rows": 0, "suggestedSapObject": "S4COM_BANKACCOUNT_V1"}]}

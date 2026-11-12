@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "ORDERS", "kind": "TABLE", "rows": 21791, "suggestedSapObject": "ORDERS"}, {"name": "ORDER_LINES", "kind": "TABLE", "rows": 31107, "suggestedSapObject": "ORDER_LINES"}]}

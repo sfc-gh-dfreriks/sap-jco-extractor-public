@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CREDITMEMOREQUEST", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CREDITMEMOREQUEST"}, {"name": "CREDITMEMOREQUESTITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CREDITMEMOREQUESTITEM"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CASHFLOW", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CASHFLOW"}, {"name": "CASHFLOWFORECAST", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CASHFLOWFORECAST"}, {"name": "SAP_S4COM_CASHFLOW_V1", "kind": "VIEW", "rows": 0, "suggestedSapObject": "S4COM_CASHFLOW_V1"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "COURSECAPABILITYRATING", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COURSECAPABILITYRATING"}, {"name": "COURSETEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COURSETEXT"}]}

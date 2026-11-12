@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BILL_NOTIFICATIONS", "kind": "TABLE", "rows": 53028, "suggestedSapObject": "BILL_NOTIFICATIONS"}, {"name": "COLLECTION_NOTICES", "kind": "TABLE", "rows": 23306, "suggestedSapObject": "COLLECTION_NOTICES"}, {"name": "PRINT_MAILINGS", "kind": "TABLE", "rows": 66972, "suggestedSapObject": "PRINT_MAILINGS"}]}

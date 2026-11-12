@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CONSOLIDATIONCHARTOFACCOUNTS", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONSOLIDATIONCHARTOFACCOUNTS"}, {"name": "CONSOLIDATIONCHARTOFACCOUNTSTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONSOLIDATIONCHARTOFACCOUNTSTEXT"}]}

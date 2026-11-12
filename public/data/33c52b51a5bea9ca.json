@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CNSLDTNFINANCIALMANAGEMENTAREA", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CNSLDTNFINANCIALMANAGEMENTAREA"}, {"name": "CNSLDTNFINMANAGEMENTAREATEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CNSLDTNFINMANAGEMENTAREATEXT"}]}

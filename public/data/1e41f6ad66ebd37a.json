@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CNSLDTNGLCHARTOFACCOUNTS", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CNSLDTNGLCHARTOFACCOUNTS"}, {"name": "CNSLDTNGLCHARTOFACCOUNTSTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CNSLDTNGLCHARTOFACCOUNTSTEXT"}]}

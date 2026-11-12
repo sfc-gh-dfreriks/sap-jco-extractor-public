@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "VENDORINFO", "kind": "TABLE", "rows": 10, "suggestedSapObject": "VENDORINFO"}, {"name": "VENDORINFOTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "VENDORINFOTEXT"}, {"name": "VENDORINFOTIMESLICE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "VENDORINFOTIMESLICE"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BILLABLECONTROL", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BILLABLECONTROL"}, {"name": "BILLABLECONTROLTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "BILLABLECONTROLTEXT"}]}

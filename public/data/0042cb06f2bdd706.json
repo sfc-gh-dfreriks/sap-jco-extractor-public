@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "LEARNINGENROLLMENT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "LEARNINGENROLLMENT"}, {"name": "SAP_BDC_SF_ANALYTICS_LEARNINGENROLLMENT_V1", "kind": "VIEW", "rows": 0, "suggestedSapObject": "BDC_SF_ANALYTICS_LEARNINGENROLLMENT_V1"}]}

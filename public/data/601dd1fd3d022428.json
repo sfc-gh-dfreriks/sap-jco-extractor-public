@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "DUNNINGBLOCKINGREASON", "kind": "TABLE", "rows": 10, "suggestedSapObject": "DUNNINGBLOCKINGREASON"}, {"name": "DUNNINGBLOCKINGREASONTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "DUNNINGBLOCKINGREASONTEXT"}]}

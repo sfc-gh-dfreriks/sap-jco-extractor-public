@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "FISCALYEAR", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FISCALYEAR"}, {"name": "FISCALYEARVARIANT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FISCALYEARVARIANT"}, {"name": "FISCALYEARVARIANTTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FISCALYEARVARIANTTEXT"}]}

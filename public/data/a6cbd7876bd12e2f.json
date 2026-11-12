@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "AFE_BALLOTS", "kind": "TABLE", "rows": 176, "suggestedSapObject": "AFE_BALLOTS"}, {"name": "AUDIT_EXCEPTIONS", "kind": "TABLE", "rows": 40, "suggestedSapObject": "AUDIT_EXCEPTIONS"}, {"name": "JIB_DISPUTES", "kind": "TABLE", "rows": 49, "suggestedSapObject": "JIB_DISPUTES"}]}

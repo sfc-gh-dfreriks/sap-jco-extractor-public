@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "BILLINGDOCUMENT", "kind": "TABLE", "rows": 54310, "suggestedSapObject": "BILLINGDOCUMENT"}, {"name": "BUSINESSPARTNER", "kind": "TABLE", "rows": 2250, "suggestedSapObject": "BUSINESSPARTNER"}, {"name": "SNOWPARK_TEMP_TABLE_F7ZJ9E3YN3", "kind": "TABLE", "rows": 54000, "suggestedSapObject": "SNOWPARK_TEMP_TABLE_F7ZJ9E3YN3"}]}

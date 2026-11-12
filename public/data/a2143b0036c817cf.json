@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "ASSESSMENTHISTORY", "kind": "TABLE", "rows": 10, "suggestedSapObject": "ASSESSMENTHISTORY"}, {"name": "GROWTHPORTFOLIOATTRIBUTE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "GROWTHPORTFOLIOATTRIBUTE"}]}

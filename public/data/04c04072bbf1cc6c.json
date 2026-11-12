@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CEPCT", "kind": "TABLE", "rows": 8, "suggestedSapObject": "CEPCT"}, {"name": "CSLT", "kind": "TABLE", "rows": 6, "suggestedSapObject": "CSLT"}, {"name": "GLPCA", "kind": "TABLE", "rows": 10000, "suggestedSapObject": "GLPCA"}, {"name": "GLPCP", "kind": "TABLE", "rows": 5000, "suggestedSapObject": "GLPCP"}]}

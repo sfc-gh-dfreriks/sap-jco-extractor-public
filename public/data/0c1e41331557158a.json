@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "JOURNALENTRY", "kind": "TABLE", "rows": 5150, "suggestedSapObject": "JOURNALENTRY"}, {"name": "JOURNALENTRYITEMBILLOFEXCHANGE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "JOURNALENTRYITEMBILLOFEXCHANGE"}, {"name": "SAP_S4COM_JOURNALENTRYHEADER_V1", "kind": "VIEW", "rows": 0, "suggestedSapObject": "S4COM_JOURNALENTRYHEADER_V1"}]}

@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "COUNTRY", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COUNTRY"}, {"name": "COUNTRYTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "COUNTRYTEXT"}]}

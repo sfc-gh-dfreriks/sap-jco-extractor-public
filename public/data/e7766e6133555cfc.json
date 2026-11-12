@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "FINANCIALPLANNINGENTRYITEM", "kind": "TABLE", "rows": 10, "suggestedSapObject": "FINANCIALPLANNINGENTRYITEM"}, {"name": "PLANNINGCATEGORY", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PLANNINGCATEGORY"}, {"name": "PLANNINGCATEGORYTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "PLANNINGCATEGORYTEXT"}]}

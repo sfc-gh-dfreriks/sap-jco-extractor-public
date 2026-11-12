@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "REP_QUOTA", "kind": "VIEW", "rows": 0, "suggestedSapObject": "REP_QUOTA"}, {"name": "SALES_FORECAST", "kind": "VIEW", "rows": 0, "suggestedSapObject": "SALES_FORECAST"}]}

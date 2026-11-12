@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "FACILITIES", "kind": "TABLE", "rows": 13, "suggestedSapObject": "FACILITIES"}, {"name": "LEAK_DETECTIONS", "kind": "TABLE", "rows": 336, "suggestedSapObject": "LEAK_DETECTIONS"}, {"name": "SURVEYS", "kind": "TABLE", "rows": 628, "suggestedSapObject": "SURVEYS"}]}

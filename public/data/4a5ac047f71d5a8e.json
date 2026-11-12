@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CHANGEMASTER", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CHANGEMASTER"}, {"name": "OBJECTMANAGEMENTRECORD", "kind": "TABLE", "rows": 10, "suggestedSapObject": "OBJECTMANAGEMENTRECORD"}]}

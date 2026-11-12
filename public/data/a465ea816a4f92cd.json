@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "US_TAXSOURCING", "kind": "TABLE", "rows": 10, "suggestedSapObject": "US_TAXSOURCING"}, {"name": "US_TAXSOURCINGTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "US_TAXSOURCINGTEXT"}]}

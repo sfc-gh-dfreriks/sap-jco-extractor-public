@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "CONFIGPARAMETER", "kind": "TABLE", "rows": 10, "suggestedSapObject": "CONFIGPARAMETER"}, {"name": "DATAPRODUCTCONFIG", "kind": "TABLE", "rows": 10, "suggestedSapObject": "DATAPRODUCTCONFIG"}]}

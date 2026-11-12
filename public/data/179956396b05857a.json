@@ -1,0 +1,1 @@
+{"status": 200, "body": [{"name": "JOBFUNCTION", "kind": "TABLE", "rows": 10, "suggestedSapObject": "JOBFUNCTION"}, {"name": "JOBFUNCTIONTEXT", "kind": "TABLE", "rows": 10, "suggestedSapObject": "JOBFUNCTIONTEXT"}, {"name": "JOBFUNCTIONTIMESLICE", "kind": "TABLE", "rows": 10, "suggestedSapObject": "JOBFUNCTIONTIMESLICE"}]}
