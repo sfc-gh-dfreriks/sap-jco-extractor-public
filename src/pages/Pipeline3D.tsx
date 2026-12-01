@@ -1,4 +1,4 @@
-import { Suspense, lazy, useMemo, useState } from 'react';
+import { Suspense, lazy, useMemo, useState, useEffect, useRef } from 'react';
 import { Factory, Waves, Orbit, Play, Pause, Loader2, X, RefreshCw } from 'lucide-react';
 import { api } from '@/lib/api';
 import { useAsync } from '@/lib/useAsync';
@@ -33,6 +33,18 @@ export default function Pipeline3D(_props: PageProps) {
   const { data, error, loading, reload } = useAsync(() => api.get<any>('/pipeline'), []);
   const model = useMemo(() => (data ? buildFlowModel(data) : null), [data]);
   const sel = model?.nodes.find((n) => n.id === selected) ?? null;
+  // The scene fills the window from its own top edge down (24px = main's bottom padding), never below 480px.
+  const stage = useRef<HTMLDivElement>(null);
+  const [stageH, setStageH] = useState(620);
+  useEffect(() => {
+    const fit = () => {
+      const el = stage.current;
+      if (el) setStageH(Math.max(480, Math.floor(window.innerHeight - (el.getBoundingClientRect().top + window.scrollY) - 24)));
+    };
+    fit();
+    window.addEventListener('resize', fit);
+    return () => window.removeEventListener('resize', fit);
+  }, [data, view]);
   const current = VIEWS.find((v) => v.id === view)!;
   const totals = useMemo(() => {
     if (!model) return null;
@@ -69,7 +81,7 @@ export default function Pipeline3D(_props: PageProps) {
       </div>
       <p className="text-sm text-gray-600">{current.blurb} Drag to orbit, scroll to zoom, hover to isolate a path.</p>
 
-      <div className="relative h-[620px] overflow-hidden rounded-xl border border-gray-200 bg-slate-50 shadow-sm">
+      <div ref={stage} style={{ height: stageH }} className="relative overflow-hidden rounded-xl border border-gray-200 bg-slate-50 shadow-sm">
         <Suspense fallback={<div className="flex h-full items-center justify-center gap-2 text-sm text-gray-500"><Loader2 className="h-4 w-4 animate-spin" />Loading 3D view…</div>}>
           {model && view === 'factory' && <FactoryView model={model} playing={playing} speed={speed} selected={selected} onSelect={setSelected} />}
           {model && view === 'sankey' && <SankeyView model={model} playing={playing} speed={speed} selected={selected} onSelect={setSelected} />}
